@@ -1,4 +1,4 @@
-import { readInput, time } from "../../lib/utils";
+import { readInput, time } from "../utils";
 
 const _INPUT = await readInput("./2025/day-05/input.txt");
 

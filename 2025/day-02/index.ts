@@ -1,4 +1,4 @@
-import { time } from "../../lib/utils";
+import { time } from "../utils";
 
 const RAW_INPUT = await Bun.file("./2025/day-02/input.txt").text();
 const INPUT = RAW_INPUT.split(",");

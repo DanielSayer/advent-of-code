@@ -1,4 +1,4 @@
-import { readInput, time } from "../../lib/utils";
+import { readInput, time } from "../utils";
 
 const dirs = [
   [0, 1],

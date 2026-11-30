@@ -1,4 +1,4 @@
-import { readInput, time } from "../../lib/utils";
+import { readInput, time } from "../utils";
 
 type SwitchState = 1 | 0;
 

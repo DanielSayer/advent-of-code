@@ -1,4 +1,4 @@
-import { readInput, time } from "../../lib/utils";
+import { readInput, time } from "../utils";
 
 const RAW_INPUT = await readInput("./2025/day-09/input.txt");
 const INPUT = RAW_INPUT.map((line) => line.split(",")).map(([x, y]) => ({

@@ -1,4 +1,4 @@
-import { time, readInput } from "../../lib/utils";
+import { time, readInput } from "../utils";
 
 type Node = {
   name: string;
