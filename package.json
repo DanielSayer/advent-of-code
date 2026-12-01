@@ -4,8 +4,8 @@
   "author": "",
   "main": "index.js",
   "devDependencies": {
-    "@types/bun": "^1.3.3",
-    "typescript": "^5.9.3"
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
   },
   "description": "",
   "keywords": [],
